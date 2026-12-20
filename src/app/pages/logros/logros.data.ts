@@ -13,7 +13,7 @@
  */
 export type TipoLogro =
   | 'Reconocimiento' | 'Selección nacional' | 'Incubación' | 'Alianza' | 'Evento' | 'Medios'
-  | 'Formación' | 'Trayectoria profesional' | 'Formación de talento' | 'Desarrollo tecnológico';
+  | 'Formación' | 'Trayectoria profesional' | 'Formación de talento' | 'Desarrollo tecnológico' | 'Registro oficial';
 
 export interface Logro {
   id: string;
@@ -83,6 +83,19 @@ export const LOGROS: Logro[] = [
     ajuste: 'cover',
     icono: '🔬',
     enlace: { texto: 'Ver todos los prototipos', url: '/prototipos' }
+  },
+  {
+    id: 'registro-mipymes-2026',
+    anio: 2026,
+    tipo: 'Registro oficial',
+    titulo: 'Ya somos MIPYME',
+    subtitulo: 'Registro Único de MIPYMES · Ministerio de Desarrollo Económico y Productivo · 17 de diciembre de 2026',
+    descripcion:
+      'Quedamos inscritos como microempresa en el Registro Único de MIPYMES del Ecuador, el registro oficial que ' +
+      'identifica a las micro, pequeñas y medianas empresas para los programas públicos de promoción y apoyo.',
+    imagen: 'assets/imagenes/logros/registro-mipymes-2026.webp',
+    ajuste: 'cover',
+    icono: '📋'
   },
   {
     id: 'pymes-ecuador-cuenca-2026',
