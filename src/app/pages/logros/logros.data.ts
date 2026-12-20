@@ -85,6 +85,45 @@ export const LOGROS: Logro[] = [
     enlace: { texto: 'Ver todos los prototipos', url: '/prototipos' }
   },
   {
+    id: 'pymes-ecuador-cuenca-2026',
+    anio: 2026,
+    tipo: 'Evento',
+    titulo: 'Pymes Ecuador Cuenca 2026',
+    subtitulo: 'Hotel Oro Verde · Cuenca · 7 de diciembre de 2026',
+    descripcion:
+      'Mostramos en vivo la Plataforma JPC de Kits Interactivos (Braille, AutiSense y SignPlay) desde el stand de la ' +
+      'incubadora Kalary, y conversamos con docentes, emprendedores y empresas en esta feria para pequeñas y medianas empresas.',
+    imagen: 'assets/imagenes/logros/pymes-ecuador-cuenca-2026.webp',
+    ajuste: 'cover',
+    icono: '🤝'
+  },
+  {
+    id: 'forbes-clevel-summit-2026',
+    anio: 2026,
+    tipo: 'Evento',
+    titulo: 'Forbes C-Level Visionaries Summit',
+    subtitulo: 'Asistentes · Hotel Oro Verde · Cuenca · 1 de diciembre de 2026',
+    descripcion:
+      'Asistimos al encuentro de Forbes Ecuador en Cuenca, donde escuchamos a líderes empresariales hablar de Cuenca como ' +
+      'cuna del emprendimiento y de las perspectivas para 2027, y sumamos contactos para nuestros proyectos.',
+    imagen: 'assets/imagenes/logros/forbes-clevel-summit-2026.webp',
+    ajuste: 'cover',
+    icono: '💡'
+  },
+  {
+    id: 'casa-abierta-unae-2026',
+    anio: 2026,
+    tipo: 'Evento',
+    titulo: 'Casa Abierta de la UNAE',
+    subtitulo: 'Prácticas Docentes Innovadoras · Universidad Nacional de Educación · 19 de noviembre de 2026',
+    descripcion:
+      'Docentes y estudiantes probaron en vivo la Plataforma JPC de Kits Interactivos (Braille, AutiSense y SignPlay) ' +
+      'en nuestro espacio junto a la incubadora Kalary.',
+    imagen: 'assets/imagenes/logros/casa-abierta-unae-2026.webp',
+    ajuste: 'cover',
+    icono: '🏫'
+  },
+  {
     id: 'kalary-open-2026',
     anio: 2026,
     tipo: 'Incubación',
