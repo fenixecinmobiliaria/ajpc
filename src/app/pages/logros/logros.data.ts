@@ -39,6 +39,21 @@ export interface Logro {
 
 export const LOGROS: Logro[] = [
   {
+    id: 'primer-lugar-kalary-open-2026',
+    anio: 2026,
+    tipo: 'Reconocimiento',
+    titulo: 'Primer lugar en el Kalary Open 2026',
+    subtitulo: 'Concurso de la incubadora Kalary Open · Universidad Católica de Cuenca · 13 de diciembre de 2026',
+    descripcion:
+      'Ganamos el concurso de la incubadora Kalary Open con la Plataforma JPC de Kits Interactivos de Tecnología Asistiva ' +
+      '(Braille, AutiSense y SignPlay), entre 15 proyectos tecnológicos. ' +
+      'El siguiente paso es validarla en centros de educación especial.',
+    imagen: 'assets/imagenes/logros/primer-lugar-kalary-open-2026.webp',
+    ajuste: 'cover',
+    icono: '🏆',
+    enlace: { texto: 'Conocer la plataforma', url: 'https://kits-jpc-electronics.web.app' }
+  },
+  {
     id: 'presentacion-plataforma-kalary-2026',
     anio: 2026,
     tipo: 'Evento',
